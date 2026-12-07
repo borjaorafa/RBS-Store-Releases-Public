@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "atualizado_em": "2026-12-07T06:54:18.367Z",
+  "atualizado_em": "2026-12-07T07:35:44.521Z",
   "produtos": [
     {
       "id": "da-o-papo",
@@ -323,7 +323,7 @@
               "sha256": "508c10946f3781220e65410a44f1e4d4af9a29523fc568d595c2f0d8f2e768bf",
               "url": "https://github.com/borjaorafa/RBS-Store-Releases-Public/releases/download/mail-v13.0.16/Mail-by-RBS-Technology-v13.0.16-Setup.exe",
               "assinatura": null,
-              "downloads": 0
+              "downloads": 1
             }
           ]
         }
@@ -590,25 +590,33 @@
       },
       "faq": [],
       "roadmap_publico": null,
-      "versao_atual": "1.105.661",
+      "versao_atual": "1.105.1110",
       "versoes": [
+        {
+          "id": "471946323",
+          "numero": "1.105.1110",
+          "changelog": "Versão 1.105.1110",
+          "criado_em": "2026-12-07T07:34:44Z",
+          "prioridade": null,
+          "arquivos": [
+            {
+              "id": "844423513",
+              "nome": "Nine2Five-Setup-1.105.1110.exe",
+              "tamanho": 182820270,
+              "sha256": "cbe3a74acb34846c5e1cbc8af2c33c2eb3fee1354d17998e98aad5db1acea1a9",
+              "url": "https://github.com/borjaorafa/RBS-Store-Releases-Public/releases/download/nine2five-v1.105.1110/Nine2Five-Setup-1.105.1110.exe",
+              "assinatura": null,
+              "downloads": 0
+            }
+          ]
+        },
         {
           "id": "459976793",
           "numero": "1.105.661",
           "changelog": "",
           "criado_em": "2026-11-26T22:56:33Z",
           "prioridade": null,
-          "arquivos": [
-            {
-              "id": "798028514",
-              "nome": "Nine2Five-Setup-1.105.661.exe",
-              "tamanho": 151971372,
-              "sha256": "6f7e421cc8dda96de1087f9aa5fbb6613f1a601d42d6c75f50d2527d54a4bd2d",
-              "url": "https://github.com/borjaorafa/RBS-Store-Releases-Public/releases/download/nine2five-v1.105.661/Nine2Five-Setup-1.105.661.exe",
-              "assinatura": null,
-              "downloads": 1
-            }
-          ]
+          "arquivos": []
         }
       ]
     },
