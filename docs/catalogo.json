@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "atualizado_em": "2026-11-27T05:31:16.765Z",
+  "atualizado_em": "2026-12-07T06:54:18.367Z",
   "produtos": [
     {
       "id": "da-o-papo",
@@ -307,8 +307,27 @@
       },
       "faq": [],
       "roadmap_publico": null,
-      "versao_atual": null,
-      "versoes": []
+      "versao_atual": "13.0.16",
+      "versoes": [
+        {
+          "id": "471911118",
+          "numero": "13.0.16",
+          "changelog": "Versão 13.0.16",
+          "criado_em": "2026-12-07T06:53:33Z",
+          "prioridade": null,
+          "arquivos": [
+            {
+              "id": "844292543",
+              "nome": "Mail-by-RBS-Technology-v13.0.16-Setup.exe",
+              "tamanho": 143469713,
+              "sha256": "508c10946f3781220e65410a44f1e4d4af9a29523fc568d595c2f0d8f2e768bf",
+              "url": "https://github.com/borjaorafa/RBS-Store-Releases-Public/releases/download/mail-v13.0.16/Mail-by-RBS-Technology-v13.0.16-Setup.exe",
+              "assinatura": null,
+              "downloads": 0
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "meu-financeiro",
