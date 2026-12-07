@@ -1,10 +1,11 @@
 {
   "schema": 1,
-  "atualizado_em": "2026-12-07T07:35:44.521Z",
+  "atualizado_em": "2026-12-07T08:22:37.830Z",
   "produtos": [
     {
       "id": "da-o-papo",
       "nome": "Dá o Papo!",
+      "adicionado_em": null,
       "desenvolvedor": "RBS Technology",
       "descricao": "Aplicativo de transcrição que transforma conteúdo falado em texto para facilitar o registro e o aproveitamento de informações. Foi pensado para quem lida com gravações de reuniões, apresentações, entrevistas, estudos ou orientações de trabalho e precisa consultar o conteúdo depois. O fluxo reúne envio de arquivos, processamento de áudio ou vídeo e acesso à transcrição resultante. A proposta é economizar o tempo gasto ouvindo repetidamente uma gravação e tornar o material mais fácil de pesquisar, revisar e reutilizar.",
       "destaque_ordem": null,
@@ -59,8 +60,46 @@
       "versoes": []
     },
     {
+      "id": "deskview",
+      "nome": "DeskView",
+      "adicionado_em": "2026-12-07",
+      "desenvolvedor": "RBS Technology",
+      "descricao": "Software da RBS Technology.",
+      "destaque_ordem": null,
+      "banner_url": null,
+      "categoria": "Outros",
+      "logo_url": "logos/deskview.webp",
+      "plataforma": "Não informada",
+      "requisitos": "",
+      "site_url": null,
+      "comercial": {
+        "publico_alvo": [],
+        "diferenciais": [],
+        "complementares": [],
+        "modelo": "nao-informado",
+        "situacao": "nao-informada",
+        "aplicacao_url": null
+      },
+      "funcionalidades": [],
+      "instrucoes_instalacao": [],
+      "capturas": [],
+      "videos": [],
+      "compatibilidade": {
+        "sistemas": [],
+        "arquitetura": "",
+        "versao_minima": "",
+        "memoria": "",
+        "armazenamento": ""
+      },
+      "faq": [],
+      "roadmap_publico": null,
+      "versao_atual": null,
+      "versoes": []
+    },
+    {
       "id": "diario-de-pressao",
       "nome": "Diário de Pressão",
+      "adicionado_em": null,
       "desenvolvedor": "RBS Technology",
       "descricao": "Aplicativo para acompanhar a pressão arterial e organizar informações importantes da rotina de saúde em um só lugar. Permite registrar medições de pressão e batimentos, acompanhar peso e medicamentos e consultar o histórico por diferentes períodos. Gráficos, médias e indicadores facilitam a identificação de variações ao longo do tempo, ajudando o usuário a levar registros mais claros às consultas. É uma ferramenta de acompanhamento pessoal, não de diagnóstico médico.",
       "destaque_ordem": null,
@@ -112,6 +151,7 @@
     {
       "id": "dolphin-pdf",
       "nome": "Dolphin PDF",
+      "adicionado_em": null,
       "desenvolvedor": "RBS Technology",
       "descricao": "Ferramenta de trabalho com documentos PDF.",
       "destaque_ordem": 4,
@@ -159,6 +199,7 @@
     {
       "id": "evolut-kronus",
       "nome": "Evolut Kronus",
+      "adicionado_em": null,
       "desenvolvedor": "RBS Technology",
       "descricao": "Sistema para gestão técnica de ativos, manutenção e assistência, com uma visão organizada de equipamentos, histórico e intervenções. Centraliza ordens de serviço, inspeções, ocorrências e planejamento, além de informações de custos e arquivos vinculados aos ativos. Foi concebido para dar rastreabilidade às atividades de campo e apoiar a gestão da operação e dos serviços prestados.",
       "destaque_ordem": 2,
@@ -211,6 +252,7 @@
     {
       "id": "evolut-lite",
       "nome": "Evolut Lite",
+      "adicionado_em": null,
       "desenvolvedor": "RBS Technology",
       "descricao": "Sistema de gestão empresarial para concentrar processos comerciais e administrativos em uma mesma operação. Reúne cadastros, vendas rápidas e pedidos, controle de estoque, compras, serviços, rotinas financeiras e consultas gerenciais. A proposta é permitir que pequenas operações encontrem as ferramentas do dia a dia sem alternar entre vários sistemas, acompanhando produtos, movimentações e resultados com mais organização. A interface busca equilibrar rapidez no atendimento e controle das informações.",
       "destaque_ordem": null,
@@ -266,6 +308,7 @@
     {
       "id": "mail",
       "nome": "Mail by RBS Technology",
+      "adicionado_em": null,
       "desenvolvedor": "RBS Technology",
       "descricao": "Cliente de e-mail.",
       "destaque_ordem": null,
@@ -332,6 +375,7 @@
     {
       "id": "meu-financeiro",
       "nome": "Meu Financeiro",
+      "adicionado_em": null,
       "desenvolvedor": "RBS Technology",
       "descricao": "Organização de receitas e despesas.",
       "destaque_ordem": null,
@@ -380,6 +424,7 @@
     {
       "id": "meu-roteirista",
       "nome": "Meu Roteirista",
+      "adicionado_em": null,
       "desenvolvedor": "RBS Technology",
       "descricao": "Aplicativo para planejar deslocamentos com múltiplas paradas e comparar possibilidades antes de iniciar uma viagem. Organiza o roteiro de forma sequencial e apresenta alternativas considerando fatores como distância, tempo e custo estimado, ajudando a escolher a opção mais adequada à necessidade do momento. O projeto também considera preferências do usuário e o aprendizado com o uso da ferramenta. O objetivo é facilitar a preparação do percurso e reduzir decisões improvisadas durante a rota.",
       "destaque_ordem": null,
@@ -434,6 +479,7 @@
     {
       "id": "midas",
       "nome": "Midas",
+      "adicionado_em": null,
       "desenvolvedor": "RBS Technology",
       "descricao": "Ferramenta de automação contábil criada para agilizar o tratamento de extratos bancários de clientes. Importa movimentações, aplica regras de classificação para débitos e créditos, identifica lançamentos que precisam de revisão e aproveita classificações já aprendidas. Reúne informações por cliente, permite conferência das pendências e gera planilhas estruturadas para continuidade do processo contábil. O foco é diminuir tarefas repetitivas e melhorar a padronização sem eliminar a validação humana.",
       "destaque_ordem": null,
@@ -489,6 +535,7 @@
     {
       "id": "midgard-browser",
       "nome": "Midgard Browser",
+      "adicionado_em": null,
       "desenvolvedor": "RBS Technology",
       "descricao": "Navegador desktop com foco em desempenho.",
       "destaque_ordem": 3,
@@ -537,6 +584,7 @@
     {
       "id": "nine2five",
       "nome": "Nine2Five",
+      "adicionado_em": null,
       "desenvolvedor": "RBS Technology",
       "descricao": "Plataforma de gestão integrada para projetos, consultorias e serviços profissionais. Centraliza clientes, contratos, atas de reuniões, atividades, prazos, responsáveis e entregáveis, evitando que informações importantes fiquem espalhadas por diferentes ferramentas. Também contempla o acompanhamento de treinamentos, execução de serviços, organização financeira e indicadores. O objetivo é dar visibilidade ao andamento do trabalho, facilitar a colaboração das equipes e manter histórico e rastreabilidade de cada entrega.",
       "destaque_ordem": 1,
@@ -606,7 +654,7 @@
               "sha256": "cbe3a74acb34846c5e1cbc8af2c33c2eb3fee1354d17998e98aad5db1acea1a9",
               "url": "https://github.com/borjaorafa/RBS-Store-Releases-Public/releases/download/nine2five-v1.105.1110/Nine2Five-Setup-1.105.1110.exe",
               "assinatura": null,
-              "downloads": 0
+              "downloads": 2
             }
           ]
         },
@@ -621,8 +669,46 @@
       ]
     },
     {
+      "id": "optika",
+      "nome": "Optika",
+      "adicionado_em": "2026-12-07",
+      "desenvolvedor": "RBS Technology",
+      "descricao": "Software da RBS Technology.",
+      "destaque_ordem": null,
+      "banner_url": null,
+      "categoria": "Outros",
+      "logo_url": "logos/optika.webp",
+      "plataforma": "Não informada",
+      "requisitos": "",
+      "site_url": null,
+      "comercial": {
+        "publico_alvo": [],
+        "diferenciais": [],
+        "complementares": [],
+        "modelo": "nao-informado",
+        "situacao": "nao-informada",
+        "aplicacao_url": null
+      },
+      "funcionalidades": [],
+      "instrucoes_instalacao": [],
+      "capturas": [],
+      "videos": [],
+      "compatibilidade": {
+        "sistemas": [],
+        "arquitetura": "",
+        "versao_minima": "",
+        "memoria": "",
+        "armazenamento": ""
+      },
+      "faq": [],
+      "roadmap_publico": null,
+      "versao_atual": null,
+      "versoes": []
+    },
+    {
       "id": "rafoot",
       "nome": "Rafoot",
+      "adicionado_em": null,
       "desenvolvedor": "RBS Technology",
       "descricao": "Projeto de aplicativo dedicado ao universo do futebol, com uma proposta visual ligada à leitura de partidas e à organização de informações esportivas. A experiência busca apresentar conteúdos relacionados ao jogo de forma acessível, com atenção à navegação, ao acompanhamento de situações em campo e à visualização tática. O Rafoot também funciona como um espaço de experimentação de interface e interação para um tema muito presente no cotidiano dos torcedores. A demonstração em vídeo apresenta o estágio visual do projeto.",
       "destaque_ordem": null,
@@ -677,6 +763,7 @@
     {
       "id": "rastro",
       "nome": "Rastro",
+      "adicionado_em": null,
       "desenvolvedor": "RBS Technology",
       "descricao": "Software voltado à organização e auditoria de informações operacionais de deslocamentos, jornadas, motoristas e veículos. A partir da importação de registros e planilhas, apoia a conferência de dados, a investigação de ocorrências e a preparação de relatórios para acompanhamento da operação. O projeto também contempla um processo de distribuição de novas versões para os usuários do sistema. Seu objetivo é reduzir o trabalho manual de análise e tornar o histórico operacional mais acessível e verificável.",
       "destaque_ordem": 6,
@@ -734,6 +821,7 @@
     {
       "id": "rbs-build-manager",
       "nome": "RBS Build Manager",
+      "adicionado_em": null,
       "desenvolvedor": "RBS Technology",
       "descricao": "Ferramenta de gerenciamento de compilação e geração de instaladores.",
       "destaque_ordem": null,
@@ -782,6 +870,7 @@
     {
       "id": "rbs-databridge",
       "nome": "RBS DataBridge",
+      "adicionado_em": null,
       "desenvolvedor": "RBS Technology",
       "descricao": "Plataforma para importação, transformação e conversão de planilhas e dados entre sistemas empresariais. Trabalha com formatos como XLSX, CSV, ODS e TXT, permitindo mapear colunas, aplicar tratamentos e validar registros antes da exportação. O projeto contempla modelos de conversão, histórico auditável e fluxos de migração entre ERPs, com foco em reduzir retrabalho e tornar transferências de dados mais consistentes.",
       "destaque_ordem": null,
@@ -832,6 +921,7 @@
     {
       "id": "rbs-desk",
       "nome": "RBS Desk",
+      "adicionado_em": null,
       "desenvolvedor": "RBS Technology",
       "descricao": "Gestão de atendimento e suporte omnichannel.",
       "destaque_ordem": null,
@@ -879,6 +969,7 @@
     {
       "id": "rbs-workspace",
       "nome": "RBS Workspace",
+      "adicionado_em": null,
       "desenvolvedor": "RBS Technology",
       "descricao": "Organização de aplicações e espaços de trabalho.",
       "destaque_ordem": null,
@@ -926,8 +1017,83 @@
       "versoes": []
     },
     {
+      "id": "screenbox",
+      "nome": "ScreenBox",
+      "adicionado_em": "2026-12-07",
+      "desenvolvedor": "RBS Technology",
+      "descricao": "Software da RBS Technology.",
+      "destaque_ordem": null,
+      "banner_url": null,
+      "categoria": "Outros",
+      "logo_url": "logos/screenbox.webp",
+      "plataforma": "Não informada",
+      "requisitos": "",
+      "site_url": null,
+      "comercial": {
+        "publico_alvo": [],
+        "diferenciais": [],
+        "complementares": [],
+        "modelo": "nao-informado",
+        "situacao": "nao-informada",
+        "aplicacao_url": null
+      },
+      "funcionalidades": [],
+      "instrucoes_instalacao": [],
+      "capturas": [],
+      "videos": [],
+      "compatibilidade": {
+        "sistemas": [],
+        "arquitetura": "",
+        "versao_minima": "",
+        "memoria": "",
+        "armazenamento": ""
+      },
+      "faq": [],
+      "roadmap_publico": null,
+      "versao_atual": null,
+      "versoes": []
+    },
+    {
+      "id": "sentinel",
+      "nome": "Sentinel",
+      "adicionado_em": "2026-12-07",
+      "desenvolvedor": "RBS Technology",
+      "descricao": "Monitoramento e controle de recursos do Windows.",
+      "destaque_ordem": null,
+      "banner_url": null,
+      "categoria": "Utilitários",
+      "logo_url": "logos/sentinel.webp",
+      "plataforma": "Windows",
+      "requisitos": "",
+      "site_url": null,
+      "comercial": {
+        "publico_alvo": [],
+        "diferenciais": [],
+        "complementares": [],
+        "modelo": "nao-informado",
+        "situacao": "nao-informada",
+        "aplicacao_url": null
+      },
+      "funcionalidades": [],
+      "instrucoes_instalacao": [],
+      "capturas": [],
+      "videos": [],
+      "compatibilidade": {
+        "sistemas": [],
+        "arquitetura": "",
+        "versao_minima": "",
+        "memoria": "",
+        "armazenamento": ""
+      },
+      "faq": [],
+      "roadmap_publico": null,
+      "versao_atual": null,
+      "versoes": []
+    },
+    {
       "id": "submundo",
       "nome": "Submundo",
+      "adicionado_em": null,
       "desenvolvedor": "RBS Technology",
       "descricao": "Projeto de jogo de simulação e estratégia em que o usuário acompanha a evolução de um personagem dentro de uma cidade com diferentes atividades e possibilidades de decisão. A experiência combina missões, negócios, territórios e mecanismos de progressão para criar objetivos de curto e longo prazo. O desenvolvimento explora a organização de sistemas de jogo, a apresentação de informações e a construção de uma interface coerente com sua ambientação. Seu foco é oferecer uma experiência interativa com identidade própria.",
       "destaque_ordem": null,
@@ -979,8 +1145,46 @@
       "versoes": []
     },
     {
+      "id": "virt-onhands",
+      "nome": "Virt OnHands",
+      "adicionado_em": "2026-12-07",
+      "desenvolvedor": "RBS Technology",
+      "descricao": "Software da RBS Technology.",
+      "destaque_ordem": null,
+      "banner_url": null,
+      "categoria": "Outros",
+      "logo_url": "logos/virt-onhands.webp",
+      "plataforma": "Não informada",
+      "requisitos": "",
+      "site_url": null,
+      "comercial": {
+        "publico_alvo": [],
+        "diferenciais": [],
+        "complementares": [],
+        "modelo": "nao-informado",
+        "situacao": "nao-informada",
+        "aplicacao_url": null
+      },
+      "funcionalidades": [],
+      "instrucoes_instalacao": [],
+      "capturas": [],
+      "videos": [],
+      "compatibilidade": {
+        "sistemas": [],
+        "arquitetura": "",
+        "versao_minima": "",
+        "memoria": "",
+        "armazenamento": ""
+      },
+      "faq": [],
+      "roadmap_publico": null,
+      "versao_atual": null,
+      "versoes": []
+    },
+    {
       "id": "worksuite",
       "nome": "WorkSuite",
+      "adicionado_em": null,
       "desenvolvedor": "RBS Technology",
       "descricao": "Suíte de produtividade.",
       "destaque_ordem": 5,
@@ -1029,6 +1233,7 @@
     {
       "id": "zipfile",
       "nome": "ZipFile",
+      "adicionado_em": null,
       "desenvolvedor": "RBS Technology",
       "descricao": "Gerenciamento de arquivos compactados.",
       "destaque_ordem": null,
