@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "atualizado_em": "2026-12-07T08:22:37.830Z",
+  "atualizado_em": "2026-12-08T19:53:50.677Z",
   "produtos": [
     {
       "id": "da-o-papo",
@@ -64,34 +64,65 @@
       "nome": "DeskView",
       "adicionado_em": "2026-12-07",
       "desenvolvedor": "RBS Technology",
-      "descricao": "Software da RBS Technology.",
+      "descricao": "DeskView é uma solução de acesso e suporte remoto voltada a computadores Windows. Seu projeto prioriza conexões diretas entre dispositivos (P2P) e comunicação em rede local (LAN), com baixo consumo de recursos e sem exigir infraestrutura paga obrigatória. Destina-se a facilitar assistência técnica, colaboração e acesso a estações de trabalho autorizadas. O escopo de conectividade inclui descoberta de dispositivos na LAN, identificação de computadores e mecanismos de presença e sinalização; modalidades avançadas de sessão dependem da versão instalada.",
       "destaque_ordem": null,
       "banner_url": null,
-      "categoria": "Outros",
+      "categoria": "Comunicação",
       "logo_url": "logos/deskview.webp",
-      "plataforma": "Não informada",
-      "requisitos": "",
+      "plataforma": "Windows",
+      "requisitos": "Windows Desktop nos computadores participantes. A conectividade depende das configurações de rede, permissões e modalidade de sessão.",
       "site_url": null,
       "comercial": {
-        "publico_alvo": [],
-        "diferenciais": [],
-        "complementares": [],
+        "publico_alvo": [
+          "Equipes de suporte técnico",
+          "Administradores de TI",
+          "Profissionais que precisam acessar estações autorizadas"
+        ],
+        "diferenciais": [
+          "Projeto orientado a conexões diretas e operação LAN",
+          "Prioridade para baixo consumo de recursos",
+          "Sem dependência obrigatória de infraestrutura paga"
+        ],
+        "complementares": [
+          "rbs-desk",
+          "screenbox",
+          "sentinel"
+        ],
         "modelo": "nao-informado",
         "situacao": "nao-informada",
         "aplicacao_url": null
       },
-      "funcionalidades": [],
+      "funcionalidades": [
+        "Descoberta de dispositivos em rede local",
+        "Identificação de computadores por aliases LAN",
+        "Presença de dispositivos com expiração",
+        "Wake-on-LAN em equipamentos compatíveis",
+        "Sinalização de conexão por proxy HTTPS",
+        "Organização e cancelamento de agendamentos",
+        "Arquitetura voltada a acesso remoto P2P e sessões autorizadas"
+      ],
       "instrucoes_instalacao": [],
       "capturas": [],
       "videos": [],
       "compatibilidade": {
-        "sistemas": [],
-        "arquitetura": "",
-        "versao_minima": "",
-        "memoria": "",
-        "armazenamento": ""
+        "sistemas": [
+          "Windows Desktop"
+        ],
+        "arquitetura": "Não informada",
+        "versao_minima": "Não informada",
+        "memoria": "Não informada",
+        "armazenamento": "Não informado"
       },
-      "faq": [],
+      "faq": [
+        {
+          "pergunta": "O DeskView exige um serviço pago para funcionar?",
+          "resposta": "O projeto prioriza conexões diretas e operação local sem infraestrutura paga obrigatória. A conectividade depende do cenário de rede e da versão."
+        },
+        {
+          "pergunta": "O acesso a outro computador é automático e irrestrito?",
+          "resposta": "Não. O uso deve ocorrer somente em computadores autorizados, respeitando permissões e consentimento aplicáveis."
+        }
+      ],
       "roadmap_publico": null,
       "versao_atual": null,
       "versoes": []
@@ -673,34 +704,61 @@
       "nome": "Optika",
       "adicionado_em": "2026-12-07",
       "desenvolvedor": "RBS Technology",
-      "descricao": "Software da RBS Technology.",
+      "descricao": "Optika é um visualizador e editor de imagens para Windows, pensado para unir a agilidade de um visualizador dedicado à praticidade de um editor de imagens. O objetivo é abrir, navegar, organizar e editar arquivos sem depender de ferramentas pesadas para tarefas cotidianas. A solução reúne visualização, edição, galeria, captura e recursos de automação, com uma experiência voltada ao uso rápido de imagens e documentos visuais.",
       "destaque_ordem": null,
       "banner_url": null,
-      "categoria": "Outros",
+      "categoria": "Utilitários",
       "logo_url": "logos/optika.webp",
-      "plataforma": "Não informada",
-      "requisitos": "",
+      "plataforma": "Windows",
+      "requisitos": "Windows Desktop. Formatos, recursos avançados e eventuais dependências de IA local variam conforme a versão.",
       "site_url": null,
       "comercial": {
-        "publico_alvo": [],
-        "diferenciais": [],
-        "complementares": [],
+        "publico_alvo": [
+          "Usuários que precisam abrir e editar imagens rapidamente",
+          "Profissionais de documentação e suporte",
+          "Criadores de conteúdo e usuários de escritório"
+        ],
+        "diferenciais": [
+          "Visualizador e editor em uma única solução",
+          "Projeto orientado à abertura rápida e edição prática",
+          "Motor nativo com C++, Direct2D e WIC"
+        ],
+        "complementares": [
+          "screenbox",
+          "dolphin-pdf",
+          "zipfile"
+        ],
         "modelo": "nao-informado",
         "situacao": "nao-informada",
         "aplicacao_url": null
       },
-      "funcionalidades": [],
+      "funcionalidades": [
+        "Visualização e navegação de imagens",
+        "Edição de imagens para tarefas cotidianas",
+        "Galeria e organização de arquivos visuais",
+        "Recursos de captura de imagens",
+        "Automação de tarefas de processamento visual",
+        "Recursos de IA local conforme a versão e a compatibilidade",
+        "Mecanismos de diagnóstico da aplicação"
+      ],
       "instrucoes_instalacao": [],
       "capturas": [],
       "videos": [],
       "compatibilidade": {
-        "sistemas": [],
-        "arquitetura": "",
-        "versao_minima": "",
-        "memoria": "",
-        "armazenamento": ""
+        "sistemas": [
+          "Windows Desktop"
+        ],
+        "arquitetura": "Não informada",
+        "versao_minima": "Não informada",
+        "memoria": "Não informada",
+        "armazenamento": "Não informado"
       },
-      "faq": [],
+      "faq": [
+        {
+          "pergunta": "O Optika substitui um editor profissional de imagens?",
+          "resposta": "Seu foco é visualização rápida e edição cotidiana. Recursos avançados variam conforme a versão; não há promessa de equivalência com editores profissionais."
+        }
+      ],
       "roadmap_publico": null,
       "versao_atual": null,
       "versoes": []
@@ -1021,34 +1079,65 @@
       "nome": "ScreenBox",
       "adicionado_em": "2026-12-07",
       "desenvolvedor": "RBS Technology",
-      "descricao": "Software da RBS Technology.",
+      "descricao": "ScreenBox é uma ferramenta desktop para captura de imagens e gravação de tela no Windows. Foi concebido para facilitar desde uma captura rápida até a produção de demonstrações, tutoriais e registros de atividades. A proposta reúne seleção de área, janela ou tela, atalhos de teclado, gravação e organização dos materiais capturados, evitando alternar entre diversos aplicativos para documentar o que acontece no computador.",
       "destaque_ordem": null,
       "banner_url": null,
-      "categoria": "Outros",
+      "categoria": "Utilitários",
       "logo_url": "logos/screenbox.webp",
-      "plataforma": "Não informada",
-      "requisitos": "",
+      "plataforma": "Windows",
+      "requisitos": "Windows. Os recursos de áudio e vídeo dependem dos dispositivos e componentes de captura compatíveis com a versão instalada.",
       "site_url": null,
       "comercial": {
-        "publico_alvo": [],
-        "diferenciais": [],
-        "complementares": [],
+        "publico_alvo": [
+          "Profissionais de suporte e treinamento",
+          "Criadores de tutoriais",
+          "Estudantes e usuários que precisam registrar atividades"
+        ],
+        "diferenciais": [
+          "Captura e gravação reunidas em uma ferramenta",
+          "Fluxo orientado a atalhos e agilidade",
+          "Organização de materiais para documentação"
+        ],
+        "complementares": [
+          "optika",
+          "dolphin-pdf",
+          "da-o-papo"
+        ],
         "modelo": "nao-informado",
         "situacao": "nao-informada",
         "aplicacao_url": null
       },
-      "funcionalidades": [],
+      "funcionalidades": [
+        "Captura de tela, janela e região selecionada",
+        "Atalhos de teclado para iniciar capturas",
+        "Cópia de imagens para a área de transferência",
+        "Salvamento e organização de capturas",
+        "Gravação de tela para tutoriais e demonstrações",
+        "Recursos de áudio e webcam conforme configuração e compatibilidade",
+        "Histórico de materiais capturados"
+      ],
       "instrucoes_instalacao": [],
       "capturas": [],
       "videos": [],
       "compatibilidade": {
-        "sistemas": [],
-        "arquitetura": "",
-        "versao_minima": "",
-        "memoria": "",
-        "armazenamento": ""
+        "sistemas": [
+          "Windows"
+        ],
+        "arquitetura": "Não informada",
+        "versao_minima": "Não informada",
+        "memoria": "Não informada",
+        "armazenamento": "Depende do volume de capturas e gravações"
       },
-      "faq": [],
+      "faq": [
+        {
+          "pergunta": "É possível gravar o áudio do computador?",
+          "resposta": "Os modos de captura de áudio dependem da versão, do dispositivo e dos componentes instalados. Consulte as notas da versão."
+        },
+        {
+          "pergunta": "Posso usar o ScreenBox para produzir tutoriais?",
+          "resposta": "Sim, essa é uma das finalidades do produto, que reúne captura de imagens e gravação de tela."
+        }
+      ],
       "roadmap_publico": null,
       "versao_atual": null,
       "versoes": []
@@ -1058,34 +1147,64 @@
       "nome": "Sentinel",
       "adicionado_em": "2026-12-07",
       "desenvolvedor": "RBS Technology",
-      "descricao": "Monitoramento e controle de recursos do Windows.",
+      "descricao": "Sentinel é uma ferramenta de monitoramento, diagnóstico e otimização de recursos do Windows, desenvolvida para acompanhar o comportamento do computador continuamente, inclusive pela bandeja do sistema. Reúne informações de memória RAM, CPU, disco e GPU, permitindo identificar sobrecargas, acompanhar intervenções e configurar políticas de otimização. Seu objetivo é reduzir interrupções e ajudar a manter a máquina responsiva, especialmente em computadores com recursos limitados, sem prometer ganhos universais de desempenho.",
       "destaque_ordem": null,
       "banner_url": null,
       "categoria": "Utilitários",
       "logo_url": "logos/sentinel.webp",
       "plataforma": "Windows",
-      "requisitos": "",
+      "requisitos": "Windows x64. Consulte os requisitos da versão publicada antes da instalação.",
       "site_url": null,
       "comercial": {
-        "publico_alvo": [],
-        "diferenciais": [],
-        "complementares": [],
+        "publico_alvo": [
+          "Usuários de computadores com recursos limitados",
+          "Profissionais de suporte técnico",
+          "Usuários que desejam acompanhar o desempenho do Windows"
+        ],
+        "diferenciais": [
+          "Monitoramento integrado de múltiplos recursos",
+          "Atuação contínua com políticas configuráveis",
+          "Rastreabilidade das intervenções e diagnóstico"
+        ],
+        "complementares": [
+          "rbs-workspace",
+          "midgard-browser"
+        ],
         "modelo": "nao-informado",
         "situacao": "nao-informada",
         "aplicacao_url": null
       },
-      "funcionalidades": [],
+      "funcionalidades": [
+        "Monitoramento contínuo de memória RAM, CPU, disco e GPU",
+        "Acompanhamento pela bandeja do sistema",
+        "Políticas de intervenção configuráveis por recurso",
+        "Central de otimização e diagnóstico",
+        "Histórico de intervenções e evidências de desempenho",
+        "Comparativos de comportamento antes e depois das intervenções",
+        "Mecanismos de recuperação cooperativa e restauração de ações compatíveis"
+      ],
       "instrucoes_instalacao": [],
       "capturas": [],
       "videos": [],
       "compatibilidade": {
-        "sistemas": [],
-        "arquitetura": "",
-        "versao_minima": "",
-        "memoria": "",
-        "armazenamento": ""
+        "sistemas": [
+          "Windows"
+        ],
+        "arquitetura": "x64",
+        "versao_minima": "Não informada",
+        "memoria": "Não informada",
+        "armazenamento": "Não informado"
       },
-      "faq": [],
+      "faq": [
+        {
+          "pergunta": "O Sentinel aumenta a capacidade física do computador?",
+          "resposta": "Não. A ferramenta monitora e administra recursos existentes. Os resultados dependem da máquina, da carga de trabalho e das políticas adotadas."
+        },
+        {
+          "pergunta": "O monitoramento depende de manter a janela aberta?",
+          "resposta": "A proposta inclui operação pela bandeja do sistema e acompanhamento em segundo plano."
+        }
+      ],
       "roadmap_publico": null,
       "versao_atual": null,
       "versoes": []
@@ -1149,34 +1268,64 @@
       "nome": "Virt OnHands",
       "adicionado_em": "2026-12-07",
       "desenvolvedor": "RBS Technology",
-      "descricao": "Software da RBS Technology.",
+      "descricao": "Virt OnHands é um projeto de virtualização voltado à execução de ambientes de sistemas operacionais desktop e Android. Seu objetivo é centralizar a criação e o gerenciamento de ambientes virtuais com controle de recursos, priorizando máquinas hospedeiras de baixo desempenho. A arquitetura prevê mecanismos adaptativos de CPU, memória, disco e GPU, com componentes externos como QEMU e ferramentas Android. A meta de atender hosts com 1 a 2 GB de RAM é um objetivo de desenvolvimento, não um requisito mínimo comprovado. A compatibilidade com cada sistema convidado depende do motor, da configuração e dos recursos disponíveis.",
       "destaque_ordem": null,
       "banner_url": null,
-      "categoria": "Outros",
+      "categoria": "Desenvolvimento",
       "logo_url": "logos/virt-onhands.webp",
-      "plataforma": "Não informada",
-      "requisitos": "",
+      "plataforma": "Windows",
+      "requisitos": "Host Windows e componentes de virtualização compatíveis (QEMU, ferramentas Android e WebView2, conforme a modalidade). Requisitos mínimos e desempenho não confirmados por benchmarks. A meta de 1–2 GB de RAM não constitui garantia de operação.",
       "site_url": null,
       "comercial": {
-        "publico_alvo": [],
-        "diferenciais": [],
-        "complementares": [],
+        "publico_alvo": [
+          "Desenvolvedores e profissionais de TI",
+          "Estudantes de tecnologia",
+          "Usuários interessados em ambientes virtuais de desktop e Android"
+        ],
+        "diferenciais": [
+          "Proposta de gerenciamento unificado de ambientes desktop e Android",
+          "Prioridade de projeto para computadores com poucos recursos",
+          "Motor adaptativo em desenvolvimento"
+        ],
+        "complementares": [
+          "sentinel",
+          "rbs-build-manager",
+          "zipfile"
+        ],
         "modelo": "nao-informado",
         "situacao": "nao-informada",
         "aplicacao_url": null
       },
-      "funcionalidades": [],
+      "funcionalidades": [
+        "Criação e organização de ambientes virtuais desktop",
+        "Gerenciamento de ambientes Android conforme componentes disponíveis",
+        "Configuração de recursos por ambiente virtual",
+        "Arquitetura de adaptação ao hardware hospedeiro",
+        "Gerenciamento do ciclo de vida dos ambientes",
+        "Integração com motores externos de virtualização"
+      ],
       "instrucoes_instalacao": [],
       "capturas": [],
       "videos": [],
       "compatibilidade": {
-        "sistemas": [],
-        "arquitetura": "",
-        "versao_minima": "",
-        "memoria": "",
-        "armazenamento": ""
+        "sistemas": [
+          "Windows (host)"
+        ],
+        "arquitetura": "Depende do motor e do sistema convidado",
+        "versao_minima": "Não informada",
+        "memoria": "Requisito mínimo não confirmado",
+        "armazenamento": "Depende das imagens dos sistemas convidados"
       },
-      "faq": [],
+      "faq": [
+        {
+          "pergunta": "O Virt OnHands funciona garantidamente em computadores com 1 GB de RAM?",
+          "resposta": "Não há garantia comprovada. Essa é uma meta de desenvolvimento; o funcionamento depende da configuração, do sistema convidado e dos recursos disponíveis."
+        },
+        {
+          "pergunta": "É possível executar iOS?",
+          "resposta": "O escopo confirmado contempla ambientes desktop e Android. Não há compatibilidade com iOS confirmada."
+        }
+      ],
       "roadmap_publico": null,
       "versao_atual": null,
       "versoes": []
