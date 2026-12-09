@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "atualizado_em": "2026-12-09T07:33:58.610Z",
+  "atualizado_em": "2026-12-09T07:37:45.926Z",
   "produtos": [
     {
       "id": "da-o-papo",
@@ -1090,8 +1090,27 @@
       },
       "faq": [],
       "roadmap_publico": null,
-      "versao_atual": null,
-      "versoes": []
+      "versao_atual": "4.1.0",
+      "versoes": [
+        {
+          "id": "474825709",
+          "numero": "4.1.0",
+          "changelog": "Versão 4.1.0",
+          "criado_em": "2026-12-09T07:36:50Z",
+          "prioridade": null,
+          "arquivos": [
+            {
+              "id": "854290621",
+              "nome": "RBS-Workspace-v4.1.0-Windows-x64-Inno-Setup.exe",
+              "tamanho": 145233246,
+              "sha256": "559cc1bbdb49922fe4cf52466ede991f5e4188919d25518ed718dfa92b746637",
+              "url": "https://github.com/borjaorafa/RBS-Store-Releases-Public/releases/download/rbs-workspace-v4.1.0/RBS-Workspace-v4.1.0-Windows-x64-Inno-Setup.exe",
+              "assinatura": null,
+              "downloads": 0
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "screenbox",
