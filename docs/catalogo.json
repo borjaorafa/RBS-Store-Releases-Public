@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "atualizado_em": "2026-12-09T07:29:46.230Z",
+  "atualizado_em": "2026-12-09T07:33:58.610Z",
   "produtos": [
     {
       "id": "da-o-papo",
@@ -1158,8 +1158,27 @@
         }
       ],
       "roadmap_publico": null,
-      "versao_atual": null,
-      "versoes": []
+      "versao_atual": "4.0.0",
+      "versoes": [
+        {
+          "id": "474821871",
+          "numero": "4.0.0",
+          "changelog": "Versão 4.0.0",
+          "criado_em": "2026-12-09T07:32:48Z",
+          "prioridade": null,
+          "arquivos": [
+            {
+              "id": "854276700",
+              "nome": "ScreenBox-Setup-v4.0.0.exe",
+              "tamanho": 410201049,
+              "sha256": "5e10a6fefc868be204bca979d16329cfb8d1aa964c78d093238b5c08353035e3",
+              "url": "https://github.com/borjaorafa/RBS-Store-Releases-Public/releases/download/screenbox-v4.0.0/ScreenBox-Setup-v4.0.0.exe",
+              "assinatura": null,
+              "downloads": 0
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "sentinel",
