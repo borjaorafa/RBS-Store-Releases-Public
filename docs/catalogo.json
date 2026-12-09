@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "atualizado_em": "2026-12-09T08:53:47.381Z",
+  "atualizado_em": "2026-12-09T09:25:09.828Z",
   "produtos": [
     {
       "id": "da-o-papo",
@@ -224,25 +224,33 @@
       },
       "faq": [],
       "roadmap_publico": null,
-      "versao_atual": "1.20.0.88",
+      "versao_atual": "1.20.0.108",
       "versoes": [
+        {
+          "id": "474935312",
+          "numero": "1.20.0.108",
+          "changelog": "Versão 1.20.0.108",
+          "criado_em": "2026-12-09T09:24:06Z",
+          "prioridade": null,
+          "arquivos": [
+            {
+              "id": "854645972",
+              "nome": "Dolphin-PDF-Setup-v1.20.0.108.exe",
+              "tamanho": 122383712,
+              "sha256": "f988ae08f6666aac606e5aa8616b2e1e6db76ed76caef71a1124d73ef6d97934",
+              "url": "https://github.com/borjaorafa/RBS-Store-Releases-Public/releases/download/dolphin-pdf-v1.20.0.108/Dolphin-PDF-Setup-v1.20.0.108.exe",
+              "assinatura": null,
+              "downloads": 0
+            }
+          ]
+        },
         {
           "id": "474901260",
           "numero": "1.20.0.88",
           "changelog": "Versão 1.20.0.88",
           "criado_em": "2026-12-09T08:53:03Z",
           "prioridade": null,
-          "arquivos": [
-            {
-              "id": "854539518",
-              "nome": "Dolphin-PDF-Setup-v1.20.0.88.exe",
-              "tamanho": 113163137,
-              "sha256": "f38131f40b7d8a0efd87b83f366279519b06c35971e17a592f41ea1cf3a49430",
-              "url": "https://github.com/borjaorafa/RBS-Store-Releases-Public/releases/download/dolphin-pdf-v1.20.0.88/Dolphin-PDF-Setup-v1.20.0.88.exe",
-              "assinatura": null,
-              "downloads": 0
-            }
-          ]
+          "arquivos": []
         }
       ]
     },
@@ -1535,7 +1543,7 @@
               "sha256": "939f0053229182dd242a091de7d2ec7470f62c31055c12a66bb39536d08d2ac9",
               "url": "https://github.com/borjaorafa/RBS-Store-Releases-Public/releases/download/zipfile-v7.1.11/ZipFile-v7.1.11-Instalador.exe",
               "assinatura": null,
-              "downloads": 1
+              "downloads": 2
             }
           ]
         }
