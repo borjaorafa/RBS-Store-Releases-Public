@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "atualizado_em": "2026-12-08T23:57:44.611Z",
+  "atualizado_em": "2026-12-09T06:54:40.288Z",
   "produtos": [
     {
       "id": "da-o-papo",
@@ -760,8 +760,27 @@
         }
       ],
       "roadmap_publico": null,
-      "versao_atual": null,
-      "versoes": []
+      "versao_atual": "4.0.2",
+      "versoes": [
+        {
+          "id": "474788207",
+          "numero": "4.0.2",
+          "changelog": "Versão 4.0.2",
+          "criado_em": "2026-12-09T06:53:03Z",
+          "prioridade": null,
+          "arquivos": [
+            {
+              "id": "854143689",
+              "nome": "Optika-Setup-v4.0.2.exe",
+              "tamanho": 18517504,
+              "sha256": "ce2ae62028f3ad349f8020ecfc8472b7c53a6fd25e4b4711611b881784fde6e6",
+              "url": "https://github.com/borjaorafa/RBS-Store-Releases-Public/releases/download/optika-v4.0.2/Optika-Setup-v4.0.2.exe",
+              "assinatura": null,
+              "downloads": 0
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "rafoot",
