@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "atualizado_em": "2026-12-09T07:37:45.926Z",
+  "atualizado_em": "2026-12-09T08:37:16.550Z",
   "produtos": [
     {
       "id": "da-o-papo",
@@ -397,7 +397,7 @@
               "sha256": "508c10946f3781220e65410a44f1e4d4af9a29523fc568d595c2f0d8f2e768bf",
               "url": "https://github.com/borjaorafa/RBS-Store-Releases-Public/releases/download/mail-v13.0.16/Mail-by-RBS-Technology-v13.0.16-Setup.exe",
               "assinatura": null,
-              "downloads": 1
+              "downloads": 2
             }
           ]
         }
@@ -1106,7 +1106,7 @@
               "sha256": "559cc1bbdb49922fe4cf52466ede991f5e4188919d25518ed718dfa92b746637",
               "url": "https://github.com/borjaorafa/RBS-Store-Releases-Public/releases/download/rbs-workspace-v4.1.0/RBS-Workspace-v4.1.0-Windows-x64-Inno-Setup.exe",
               "assinatura": null,
-              "downloads": 0
+              "downloads": 1
             }
           ]
         }
@@ -1193,7 +1193,7 @@
               "sha256": "5e10a6fefc868be204bca979d16329cfb8d1aa964c78d093238b5c08353035e3",
               "url": "https://github.com/borjaorafa/RBS-Store-Releases-Public/releases/download/screenbox-v4.0.0/ScreenBox-Setup-v4.0.0.exe",
               "assinatura": null,
-              "downloads": 0
+              "downloads": 1
             }
           ]
         }
@@ -1279,7 +1279,7 @@
               "sha256": "e1541c3cbf2932bb67abe7c776b9dd86e8063152df91a49bbc20eb31def44009",
               "url": "https://github.com/borjaorafa/RBS-Store-Releases-Public/releases/download/sentinel-v8.0.4/Sentinel-Setup-v8.0.4.exe",
               "assinatura": null,
-              "downloads": 0
+              "downloads": 1
             }
           ]
         }
@@ -1500,8 +1500,27 @@
       },
       "faq": [],
       "roadmap_publico": null,
-      "versao_atual": null,
-      "versoes": []
+      "versao_atual": "7.1.11",
+      "versoes": [
+        {
+          "id": "474881508",
+          "numero": "7.1.11",
+          "changelog": "Versão 7.1.11",
+          "criado_em": "2026-12-09T08:36:30Z",
+          "prioridade": null,
+          "arquivos": [
+            {
+              "id": "854483937",
+              "nome": "ZipFile-v7.1.11-Instalador.exe",
+              "tamanho": 274416128,
+              "sha256": "939f0053229182dd242a091de7d2ec7470f62c31055c12a66bb39536d08d2ac9",
+              "url": "https://github.com/borjaorafa/RBS-Store-Releases-Public/releases/download/zipfile-v7.1.11/ZipFile-v7.1.11-Instalador.exe",
+              "assinatura": null,
+              "downloads": 0
+            }
+          ]
+        }
+      ]
     }
   ]
 }
