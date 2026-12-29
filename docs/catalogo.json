@@ -1,7 +1,48 @@
 {
   "schema": 1,
-  "atualizado_em": "2026-12-29T15:00:56.097Z",
+  "atualizado_em": "2026-12-29T15:05:44.566Z",
   "produtos": [
+    {
+      "id": "bastiao",
+      "nome": "Bastião",
+      "adicionado_em": "2026-12-29",
+      "desenvolvedor": "RBS Technology",
+      "descricao": "Bastião, o seu porteiro eletrônico.",
+      "destaque_ordem": null,
+      "banner_url": null,
+      "categoria": "Cliente de e-mail",
+      "logo_url": "logos/bastiao-37a5abe8dcdd.webp",
+      "plataforma": "Windows",
+      "requisitos": "",
+      "site_url": null,
+      "comercial": {
+        "publico_alvo": [
+          "Profissionais que utilizam e-mail"
+        ],
+        "diferenciais": [
+          "Cliente dedicado à comunicação por e-mail"
+        ],
+        "complementares": [],
+        "modelo": "nao-informado",
+        "situacao": "nao-informada",
+        "aplicacao_url": null
+      },
+      "funcionalidades": [],
+      "instrucoes_instalacao": [],
+      "capturas": [],
+      "videos": [],
+      "compatibilidade": {
+        "sistemas": [],
+        "arquitetura": "",
+        "versao_minima": "",
+        "memoria": "",
+        "armazenamento": ""
+      },
+      "faq": [],
+      "roadmap_publico": null,
+      "versao_atual": null,
+      "versoes": []
+    },
     {
       "id": "da-o-papo",
       "nome": "Dá o Papo!",
