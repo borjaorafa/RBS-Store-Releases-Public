@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "atualizado_em": "2026-12-09T09:25:09.828Z",
+  "atualizado_em": "2026-12-29T15:00:56.097Z",
   "produtos": [
     {
       "id": "da-o-papo",
@@ -240,7 +240,7 @@
               "sha256": "f988ae08f6666aac606e5aa8616b2e1e6db76ed76caef71a1124d73ef6d97934",
               "url": "https://github.com/borjaorafa/RBS-Store-Releases-Public/releases/download/dolphin-pdf-v1.20.0.108/Dolphin-PDF-Setup-v1.20.0.108.exe",
               "assinatura": null,
-              "downloads": 0
+              "downloads": 2
             }
           ]
         },
